@@ -1,0 +1,36 @@
+{
+  "name": "playwright-demoblaze",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for DemoBlaze e-commerce website",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:signup": "npx playwright test tests/signup.spec.ts",
+    "test:login": "npx playwright test tests/login.spec.ts",
+    "test:e2e": "npx playwright test tests/e2e-flow.spec.ts",
+    "test:edge": "npx playwright test tests/edge-cases.spec.ts",
+    "report": "npx playwright show-report",
+    "test:allure": "npx playwright test --reporter=list,allure-playwright",
+    "allure:generate": "node ./scripts/allure-generate.js",
+    "allure:open": "npx allure open allure-report"
+  },
+  "keywords": [
+    "e2e",
+    "testing",
+    "automation",
+    "playwright",
+    "demoblaze"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "allure-commandline": "^2.16.0",
+    "allure-playwright": "^2.0.0",
+    "typescript": "^5.3.0"
+  }
+}
